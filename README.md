@@ -23,19 +23,19 @@ Retrieving data from multiple tables
 
 ## Browser Output Example
 ##Query 1.A
-![Project Logo](Assets/Query1_4.png)
+![Project Logo](Assets/Query1A_89.png)
 
 ##Query 1.B
-![Project Logo](Assets/Query2_4.png)
+![Project Logo](Assets/Query1B_89.png)
 
 ##Query 2
-![Project Logo](Assets/Query3_4.png)
+![Project Logo](Assets/Query2_89.png)
 
 ##Query 3.A
-![Project Logo](Assets/Query4_4.png)
+![Project Logo](Assets/Query3A_89.png)
 
 ##Query 3.B
-![Project Logo](Assets/Query5_4.png)
+![Project Logo](Assets/Query3B_89.png)
 
 [Back to Top](#single-query)
 

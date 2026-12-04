@@ -1,1 +1,13 @@
+/*******************************************
+Query 1: Write a query that generates a new userid and email for all of it’s customers by using a subquery as a inline view (temp table).
+Query 1.A: First get the following query working that will generate a new userid for all customers. How to generate userid:
+• First CONCAT the following parts: first 2 letters of the first name , an underscore, first 5 letters of the last name, the customer id
+• Then LOWER case all letters
+**********************************************/
+SELECT 
+    customer_id,
+    first_name,
+    last_name,
+    LOWER(CONCAT(LEFT(first_name, 2), '_', LEFT(last_name, 5), customer_id)) AS userid
+FROM customer;
 
